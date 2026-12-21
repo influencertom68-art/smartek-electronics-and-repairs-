@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about SMART-TEK Electronics & Repairs.">
+  <title>About Us | SMART-TEK Electronics & Repairs</title>
+  <style>
+    :root { --navy:#071426; --blue:#1479e8; --cyan:#35d4e8; --light:#f4f7fb; --ink:#172235; --muted:#637187; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; background:var(--light); color:var(--ink); line-height:1.7; }
+    header { background:linear-gradient(125deg,#061225,#0d3260 70%,#087fbd); color:white; padding:22px 7%; }
+    nav { max-width:1080px; margin:auto; display:flex; justify-content:space-between; align-items:center; gap:18px; }
+    .brand { font-size:1.2rem; font-weight:800; letter-spacing:.5px; }
+    .brand span { color:var(--cyan); }
+    nav a { color:white; text-decoration:none; margin-left:18px; font-weight:600; font-size:.95rem; }
+    .hero { text-align:center; padding:75px 7% 82px; color:white; background:linear-gradient(125deg,#061225,#0d3260 70%,#087fbd); }
+    .eyebrow { color:var(--cyan); text-transform:uppercase; letter-spacing:2px; font-weight:700; font-size:.8rem; }
+    h1 { font-size:clamp(2.4rem,6vw,4rem); line-height:1.1; margin:12px 0; }
+    .hero p { max-width:680px; margin:0 auto; color:#d4e2f3; font-size:1.08rem; }
+    main { max-width:1080px; margin:auto; padding:60px 7%; }
+    .intro { display:grid; grid-template-columns:1.2fr .8fr; gap:35px; align-items:center; }
+    h2 { color:var(--navy); font-size:2rem; line-height:1.2; margin:10px 0 16px; }
+    p { color:var(--muted); }
+    .visual { background:linear-gradient(145deg,#0b2341,#1268a9); border-radius:18px; min-height:250px; display:grid; place-items:center; color:white; text-align:center; padding:25px; }
+    .visual .tool { font-size:4.5rem; }
+    .visual h3 { margin:8px 0 0; font-size:1.4rem; }
+    .values { margin-top:65px; }
+    .values-heading { text-align:center; margin-bottom:28px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .card { background:white; border:1px solid #e5ebf3; border-radius:14px; padding:24px; box-shadow:0 8px 24px rgba(17,38,67,.05); }
+    .card .icon { font-size:2rem; }
+    .card h3 { color:var(--navy); margin:10px 0 5px; }
+    .card p { margin:0; }
+    .mission { margin-top:55px; padding:32px; border-radius:18px; background:#e8f3ff; }
+    .mission h2 { margin-top:0; }
+    .contact { margin-top:55px; background:white; border:1px solid #e5ebf3; border-radius:16px; padding:30px; text-align:center; }
+    .contact a { display:inline-block; margin-top:8px; background:var(--blue); color:white; padding:12px 20px; border-radius:8px; text-decoration:none; font-weight:700; }
+    footer { background:#061225; color:#c7d5e7; text-align:center; padding:22px 7%; font-size:.9rem; }
+    footer p { color:#c7d5e7; margin:0; }
+    @media(max-width:720px) {
+      nav { flex-direction:column; align-items:flex-start; }
+      nav a { margin:0 14px 0 0; }
+      .intro { grid-template-columns:1fr; }
+      .grid { grid-template-columns:1fr; }
+      main { padding-top:42px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <div class="brand">SMART-TEK <span>Electronics</span></div>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">Who We Are</div>
+    <h1>About SMART-TEK</h1>
+    <p>Your trusted destination for electronics repair, computer support and practical technology solutions.</p>
+  </section>
+
+  <main>
+    <section class="intro">
+      <div>
+        <div class="eyebrow">Our Story</div>
+        <h2>Making technology easier, one repair at a time.</h2>
+        <p>SMART-TEK Electronics &amp; Repairs is focused on helping people keep their devices working. We provide technical support, troubleshoot device problems and aim to offer practical solutions customers can understand.</p>
+        <p>We believe good service starts with listening, careful diagnosis and clear communication. Whether you need help with a phone, computer or another supported electronic device, we are ready to assist.</p>
+      </div>
+      <div class="visual">
+        <div>
+          <div class="tool" aria-hidden="true">🛠️</div>
+          <h3>SMART-TEK Electronics &amp; Repairs</h3>
+          <p style="color:#d7e8f8">Technology fixed. Service you can trust.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="values">
+      <div class="values-heading">
+        <div class="eyebrow">What Matters To Us</div>
+        <h2>Our Core Values</h2>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎯</div>
+          <h3>Quality Service</h3>
+          <p>We aim to handle every device with care and attention to detail.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🤝</div>
+          <h3>Honesty</h3>
+          <p>We value clear explanations and straightforward communication.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">💡</div>
+          <h3>Practical Solutions</h3>
+          <p>We focus on useful technical solutions that address the problem.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="mission">
+      <div class="eyebrow">Our Mission</div>
+      <h2>To provide dependable electronics repair and technical support.</h2>
+      <p>Our mission is to make everyday technology more reliable through careful troubleshooting, helpful service and solutions that put customers first.</p>
+    </section>
+
+    <section class="contact">
+      <h2>Have a device that needs attention?</h2>
+      <p>Get in touch with SMART-TEK Electronics &amp; Repairs and tell us how we can help.</p>
+      <a href="index.html#contact">Contact Us</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> SMART-TEK Electronics &amp; Repairs. All rights reserved.</p>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
