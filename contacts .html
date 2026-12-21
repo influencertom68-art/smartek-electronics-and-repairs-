@@ -16,7 +16,60 @@ h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.1;margin:12px 0}.hero p{color:
 main{max-width:1080px;margin:auto;padding:56px 7%}.intro{text-align:center;margin-bottom:32px}
 h2{color:var(--navy);font-size:2rem;margin:8px 0}.intro p,.card p{color:var(--muted)}
 .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:white;border:1px solid #e5ebf3;border-radius:15px;padding:25px;box-shadow:0 8px 24px rgba(17,38,67,.05)}<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact SMART-TEK Electronics & Repairs in Kambi ya Moto, Nakuru.">
+<title>Contact Us | SMART-TEK Electronics & Repairs</title>
+<style>
+:root{--navy:#071426;--blue:#1479e8;--cyan:#35d4e8;--light:#f4f7fb;--muted:#637187}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#172235;background:var(--light);line-height:1.65}
+header,.hero{color:white;background:linear-gradient(125deg,#061225,#0d3260 70%,#087fbd)}
+header{padding:22px 7%}nav{max-width:1080px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-size:1.2rem;font-weight:800}.brand span{color:var(--cyan)}nav a{color:white;text-decoration:none;margin-left:18px;font-size:.95rem;font-weight:600}
+.hero{text-align:center;padding:70px 7% 76px}.eyebrow{color:var(--cyan);text-transform:uppercase;letter-spacing:2px;font-size:.8rem;font-weight:700}
+h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.1;margin:12px 0}.hero p{color:#d4e2f3;max-width:650px;margin:auto;font-size:1.08rem}
+main{max-width:1080px;margin:auto;padding:56px 7%}.intro{text-align:center;margin-bottom:32px}
+h2{color:var(--navy);font-size:2rem;margin:8px 0}.intro p,.card p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
 .card{background:white;border:1px solid #e5ebf3;border-radius:15px;padding:25px;box-shadow:0 8px 24px rgba(17,38,67,.05)}
+.icon{font-size:2.1rem}.card h3{color:var(--navy);margin:8px 0}.number{font-size:1.1rem;font-weight:700;color:#172235;margin:6px 0 12px}
+.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{display:inline-block;padding:10px 15px;border-radius:8px;text-decoration:none;font-weight:700;color:white;background:#1479e8}
+.btn.whatsapp{background:#168b50}.location{margin-top:22px;background:#e8f3ff;padding:25px;border-radius:15px}
+footer{background:#061225;color:#c7d5e7;text-align:center;padding:22px 7%;font-size:.9rem}footer p{margin:0}
+@media(max-width:700px){nav{flex-direction:column;align-items:flex-start}nav a{margin:0 14px 0 0}.cards{grid-template-columns:1fr}main{padding-top:42px}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Main navigation">
+<div class="brand">SMART-TEK <span>Electronics</span></div>
+<div><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="contact.html">Contact</a></div>
+</nav></header>
+<section class="hero"><div class="eyebrow">We're Here to Help</div><h1>Contact Us</h1>
+<p>Need electronics repair or technical support? Reach SMART-TEK Electronics &amp; Repairs using the details below.</p></section>
+<main>
+<section class="intro"><div class="eyebrow">Get In Touch</div><h2>Let's talk about your device.</h2>
+<p>Call us or start a WhatsApp conversation. We look forward to assisting you.</p></section>
+<section class="cards" aria-label="Phone contacts">
+<article class="card"><div class="icon" aria-hidden="true">📞</div><h3>Phone / WhatsApp 1</h3><div class="number">0769 346 471</div>
+<div class="actions"><a class="btn" href="tel:+254769346471">Call</a><a class="btn whatsapp" href="https://wa.me/254769346471" target="_blank" rel="noopener">WhatsApp</a></div></article>
+<article class="card"><div class="icon" aria-hidden="true">📞</div><h3>Phone / WhatsApp 2</h3><div class="number">0700 271 650</div>
+<div class="actions"><a class="btn" href="tel:+254700271650">Call</a><a class="btn whatsapp" href="https://wa.me/254700271650" target="_blank" rel="noopener">WhatsApp</a></div></article>
+<article class="card"><div class="icon" aria-hidden="true">📞</div><h3>Phone / WhatsApp 3</h3><div class="number">0769 117 040</div>
+<div class="actions"><a class="btn" href="tel:+254769117040">Call</a><a class="btn whatsapp" href="https://wa.me/254769117040" target="_blank" rel="noopener">WhatsApp</a></div></article>
+<article class="card"><div class="icon" aria-hidden="true">📍</div><h3>Our Location</h3><div class="number">Kambi ya Moto, Nakuru, Kenya</div>
+<p>Visit or contact us for directions and service information.</p>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Kambi+ya+Moto%2C+Nakuru%2C+Kenya" target="_blank" rel="noopener">View on Google Maps</a></article>
+</section>
+<section class="location"><div class="eyebrow">SMART-TEK Electronics &amp; Repairs</div><h2>Technology fixed. Service you can trust.</h2>
+<p>When contacting us, share your device type, model and a short description of the problem.</p></section>
+</main>
+<footer><p>&copy; <span id="year"></span> SMART-TEK Electronics &amp; Repairs. All rights reserved.</p></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body></html>
+
 .icon{font-size:2.1rem}.card h3{color:var(--navy);margin:8px 0}.number{font-size:1.1rem;font-weight:700;color:#172235;margin:6px 0 12px}
 .actions{display:flex;gap:10px;flex-wrap:wrap}.btn{display:inline-block;padding:10px 15px;border-radius:8px;text-decoration:none;font-weight:700;color:white;background:#1479e8}
 .btn.whatsapp{background:#168b50}.location{margin-top:22px;background:#e8f3ff;padding:25px;border-radius:15px}
